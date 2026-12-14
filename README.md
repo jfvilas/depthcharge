@@ -4,10 +4,10 @@ A retro destroyer-versus-submarines arcade game inside a [Kwirth](https://kwirth
 destroyer along the surface and drop depth charges on the submarines patrolling below: the deeper the
 submarine, the more it is worth, and the clock is running.
 
-![A game in play](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/depthcharge/docs/screenshots/game.png)
+![A game in play](https://raw.githubusercontent.com/jfvilas/depthcharge/master/docs/screenshots/game.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
-- Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/depthcharge`)
+- Plugin source: https://github.com/jfvilas/depthcharge
 - npm: `@jfvilas/kwirth-plugin-depthcharge`
 
 ## What it is
@@ -52,11 +52,11 @@ extension. You can also install it from a local `.tgz` with **Browse…**.
 
 The title screen:
 
-![Title](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/depthcharge/docs/screenshots/title.png)
+![Title](https://raw.githubusercontent.com/jfvilas/depthcharge/master/docs/screenshots/title.png)
 
 Full screen:
 
-![Full screen](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/depthcharge/docs/screenshots/fullscreen.png)
+![Full screen](https://raw.githubusercontent.com/jfvilas/depthcharge/master/docs/screenshots/fullscreen.png)
 
 ## Building
 
